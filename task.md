@@ -1,0 +1,22 @@
+# EduMock AI Loyihasini Yakunlash Vazifalari Ro'yxati
+
+- [x] Backend: Administrator foydalanuvchilar boshqaruvi uchun API yaratish
+  - [x] `users/views.py` da `UserViewSet` klassini qo'shish (faqat adminlar uchun ruxsatnomalar bilan)
+  - [x] `config/urls.py` da routerga `users` ni qo'shish
+- [x] Backend: Intellektual tahlil modulini boyitish
+  - [x] `prediction/services.py` da talabaning oldingi urinishlar tarixini va o'sish tendensiyasini (`learning_trend`) hisoblash
+- [x] Frontend: Sidebar va Navigatsiyani to'g'irlash
+  - [x] Admin foydalanuvchi uchun sidebar elementlariga "Foydalanuvchilar" havolasini qo'shish
+- [x] Frontend: Administrator uchun foydalanuvchilar boshqaruvi sahifasi (CRUD)
+  - [x] Foydalanuvchilar jadvali, qidiruv va filter interfeysi
+  - [x] Foydalanuvchining roli va ma'lumotlarini o'zgartirish, yangi foydalanuvchi qo'shish va o'chirish formasi
+- [x] Frontend: Talaba o'sish dinamikasi grafigi (Progress Curve)
+  - [x] Talaba dashboardida o'zlashtirish o'zgarishi chiziqli grafigini (Recharts LineChart) chiqarish
+- [x] Frontend: Mock test topshirishda jonli taymer (Countdown Timer)
+  - [x] Test topshirish jarayonida real-time teskari hisoblovchi taymer va vaqt tugasa testni avtomatik topshirish
+- [x] Frontend: Premium UI/UX va tahliliy interfeyslarni sayqallash
+  - [x] Dashboard kartalari, natijalar jadvali va prediction qismiga modern dizayn berish
+  - [x] Kirish, ro'yxatdan o'tish va test topshirish interfeyslarini chiroyli qilish
+- [x] Tekshirish va Sinash
+  - [x] Backend unit testlarini ishga tushirish va hammasi o'tishini ta'minlash
+  - [x] Loyihani lokal ishga tushirib sinash va screenshotlar uchun ma'lumotlarni tayyorlash
